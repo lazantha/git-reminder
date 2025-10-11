@@ -31,3 +31,16 @@ git clone=> 'link that need to clone in online repository '
 
 then use 
 git pull =>to get lates update from any other commits from other devs 
+
+
+
+
+
+Kodeku Git commands for learning ..................
+
+git log (for view history commits )
+git checkout (paste commit address) =>get prevously (related to pasted commit address) edited state
+
+git checkout -b 'branch name' => create the branch and switch to it 
+
+git branch -d feature-1
