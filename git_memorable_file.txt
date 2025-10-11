@@ -1,0 +1,25 @@
+git init 
+
+git config --global user.name  >check authenticity and active the repo
+git config --global user.email 
+
+
+git status
+git add *
+git rm --cached *
+git commit -m 'committing message'
+
+
+touch gitignore 
+
+
+git branch <name>
+git checkout <name> change the branch
+
+git merge (within master) <name of the branch>
+
+git remote add origin 'link to the repository'
+git branch -M main (change branch name master to main)
+git push -u origin main
+
+git remote set -url origin 'new repository link if any change '
