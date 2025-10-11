@@ -7,6 +7,6 @@
 </head>
 <body>
     <h1>Hello, World!</h1>
-    
+    <p>This is a sample paragraph in double.php file.</p>
 </body>
 </html>

@@ -6,6 +6,9 @@
     <title>Document</title>
 </head>
 <body>
+    contact.php
+    <p>This is the contact.php file.</p>
+    <p>Feel free to reach out!</p>
     
 </body>
 </html>

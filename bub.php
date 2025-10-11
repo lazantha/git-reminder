@@ -6,6 +6,12 @@
     <title>Document</title>
 </head>
 <body>
-    hello from bubble.php
+    <h1>Hello from bubble.php</h1>
+    <p>This is the bub.php file.</p>
+    <p>Additional content can go here.</p>
+    <p>More content can be added as needed.</p>
+    <p>Final content for bubble.php.</p>
+    <p>Thank you for visiting!</p>
+    
 </body>
 </html>
