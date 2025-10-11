@@ -10,6 +10,6 @@
     <p>This is the single.php file.</p>
     <p>Content specific to single.php can be added here.</p>
     <p>Feel free to customize this page as needed.</p>
-    
+    signle page
 </body>
 </html>
