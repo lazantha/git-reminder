@@ -23,3 +23,11 @@ git branch -M main (change branch name master to main)
 git push -u origin main
 
 git remote set -url origin 'new repository link if any change '
+
+
+locate to another foldert to clone any project 
+then ..
+git clone=> 'link that need to clone in online repository '
+
+then use 
+git pull =>to get lates update from any other commits from other devs 
