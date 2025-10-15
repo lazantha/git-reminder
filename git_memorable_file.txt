@@ -43,4 +43,12 @@ git checkout (paste commit address) =>get prevously (related to pasted commit ad
 
 git checkout -b 'branch name' => create the branch and switch to it 
 
-git branch -d feature-1
+git branch -d 'branch name' =>deleting branch
+
+
+
+push with the created branch to online repo
+
+git push --set upstream origin 'branch name'
+
+git push -u origin 'branch name'

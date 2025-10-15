@@ -8,5 +8,7 @@
 <body>
     <h1>Welcome to My Website</h1>
     <p>This is the index.php file.</p>
+    this is home page
+    
 </body>
 </html>
