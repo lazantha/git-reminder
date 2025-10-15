@@ -52,3 +52,14 @@ push with the created branch to online repo
 git push --set upstream origin 'branch name'
 
 git push -u origin 'branch name'
+
+run merge conflic example 
+
+git reset
+
+1) soft reset
+    the head moved back to reset point but does nothing to reset of the commits or history
+2) mix reset/default
+    the head moved back to reset point and the rest of the commits drops in staging area
+3) hard reset
+    the head moved back to reset point and also other points does removing from all the tracking 
